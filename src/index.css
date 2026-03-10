@@ -1,0 +1,32 @@
+@import 'remixicon/fonts/remixicon.css';
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@layer utilities {
+  .container-custom {
+    @apply container px-4 py-2 lg:px-8 lg:py-4 mx-auto min-w-full;
+  }
+  .checkbox-custom {
+    @apply bg-gray-100 border-gray-300 rounded-sm ring-0 ring-offset-0 checked:bg-blue-600 checked:border-blue-600 dark:checked:bg-blue-500;
+  }
+  .radio-custom {
+    @apply ring-0 ring-offset-0;
+  }
+  .input-custom {
+    @apply bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full max-w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500;
+  }
+  .input-custom-md {
+    @apply bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-1/2 p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500;
+  }
+  .label-custom {
+    @apply block mb-2 text-sm font-medium text-gray-900 dark:text-white;
+  }
+  .input-error {
+    @apply placeholder:text-red-500 border border-red-500 bg-red-100 dark:bg-red-950 dark:placeholder:text-red-300;
+  }
+  .error-text {
+    @apply text-red-500 mt-1 text-xs;
+  }
+  .table-row {
+    @apply odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700 border-gray-200;
+  }
+}
